@@ -6,9 +6,9 @@
 
 /* 使用用户提供的原始照片；CSS 取景隐藏截图黑边，不改动原始文件。 */
 .photo{--frame-height:390px;--photo-ratio:1.505;min-width:0;background-repeat:no-repeat;background-size:max(100%,calc(var(--frame-height) * var(--photo-ratio))) auto;background-position:center center}
-.photo-hero{background-image:url('assets/photo-hero.png')}.photo-river{background-image:url('assets/photo-river.png')}
-.photo-academy{--photo-ratio:.667;background-image:url('assets/photo-culture.png');background-position:center 68%}
-.photo-street{--photo-ratio:.75;background-image:url('assets/photo-street.png');background-position:center 65%}
+.photo-hero{background-image:url('https://res.cloudinary.com/vsyiadip/image/upload/f_auto/q_auto/v1796358876/photo-hero.png')}.photo-river{background-image:url('https://res.cloudinary.com/vsyiadip/image/upload/f_auto/q_auto/v1796358875/photo-river.png')}
+.photo-academy{--photo-ratio:.667;background-image:url('https://res.cloudinary.com/vsyiadip/image/upload/f_auto/q_auto/v1796358876/photo-culture.png');background-position:center 68%}
+.photo-street{--photo-ratio:.75;background-image:url('https://res.cloudinary.com/vsyiadip/image/upload/f_auto/q_auto/v1796360591/photo-street_2.webp');background-position:center 65%}
 .hero>.photo{--frame-height:610px;width:100%;height:100%}.story>.photo{height:var(--frame-height)}.reverse>.photo{grid-column:2;grid-row:1}
 @media(min-width:1500px){.hero>.photo{--frame-height:670px}}
 @media(max-width:900px){.hero>.photo{--frame-height:570px}.story>.photo{--frame-height:415px}}
