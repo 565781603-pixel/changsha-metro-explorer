@@ -1,0 +1,32 @@
+长沙地铁 · 一站一长沙
+
+非官方城市文化概念网站。页面提供的是线网与城市地标的文化导览示意，不构成官方运营信息或实时导航。
+
+本版照片均来自用户提供的图片，原文件原样复制；仅由CSS进行网页取景，保留文件内摄影署名。图片著作权归原作者所有。
+
+assets/photo-hero.png ← 4d3d0336d2b29356c968924c80de9c31.png
+assets/photo-river.png ← d2294255f4e5c3ea9941a8bd2c5a5d36.png
+assets/photo-culture.png ← 9d1da846ba34c4cdd21b0691a11e63f2.png
+assets/photo-street.png ← 012377585d42380869f96d8c1475762f.png
+
+首页：橘子洲夕照；山水区：湘江晚霞；人文区：杜甫江阁与城市；日常区：铁路旁居民街巷。
+assets/culture-map.png 为原创的静态完整线路示意图。
+assets/culture-map-underlay.png 是交互地图底图：保留站点、标签、换乘标记和六处地标卡片，线路由页面中的 SVG 动态绘制，便于播放显线动画与线路筛选。
+页面另有六张由用户提供聊天附件裁切生成的 2.5D 地标图：梅溪湖国际文化艺术中心、橘子洲青年艺术雕塑、古开福寺牌坊、天心阁、杜甫江阁、长沙广电大楼。原附件内容由用户提供；裁切图仅用于本网站。
+
+线路图资料
+
+长沙轨道交通运营线网与站点信息：长沙轨道交通官网线网数据（https://www.hncsmtr.com/creatorCMS/appManage/dt/findAllDtLineData.page）；线路站序与换乘关系交叉核对：高德地图长沙地铁线网（https://amap-pc-ssr.amap.com/ssr/subway/changsha-4301）。
+
+2号线西延二期于2026-09-04开通初期运营，开通通报列出的新站延伸至龙虎岭；图中按龙虎岭作为该方向端点绘制。湖南省人民政府门户网站，2026-09-05（https://www.hunan.gov.cn/hnszf/hnyw/zwdt/202609/t20260905_34057435.html）。截至该开通公告，长沙火车西站、邵家湾站暂缓开放，未在图中作为运营站显示。
+
+地图按用户要求简化为横向与纵向线路示意，重点换乘站和地标站已标出；不表示精确地理位置，不用于实际导航。
+
+页面地标资料参考：
+梅溪湖国际文化艺术中心：北京建院项目介绍（https://www.biad.com.cn/project/id/8/）。
+橘子洲：湖南省人民政府门户网站（https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403826.html）。
+天心阁、杜甫江阁：湖南省文化和旅游厅相关介绍（https://whhlyt.hunan.gov.cn/whhlyt/RedTourism/202305/t20230517_29341695.html；https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202411/t20241121_33507101.html）。
+马栏山视频文创产业：国家广播电视总局介绍（https://www.nrta.gov.cn/art/2019/6/28/art_3623_46428.html）。
+开福寺段落仅作概括性参访提示；开放安排以寺院公告为准。各景区活动、预约与交通信息可能调整，请出发前查看官方渠道。
+
+本页面为静态文件，不调用地图 API、定位、用户数据或外部字体。JavaScript 仅用于线路动画、筛选与页面内信息切换。

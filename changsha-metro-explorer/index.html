@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用交互线网发现长沙地铁、六处城市地标与主题漫游路线。">
+  <title>长沙地铁 · 一站一长沙</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%237ebd37'/%3E%3Cpath d='M29 12H16L10 20l6 8h13M12 20h16' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳转至正文</a>
+  <header class="header wrap">
+    <a class="brand" href="#top" aria-label="长沙地铁首页"><span class="brand-mark">CS<span>METRO</span></span><span>长沙地铁<small>CHANGSHA METRO</small></span></a>
+    <nav aria-label="主导航"><a href="#map">互动地图</a><a href="#lines">线路探索</a><a href="#places">城市地标</a><a href="#routes">漫游路线</a><a href="#guide">乘车指南</a></nav>
+    <a class="header-link" href="showcase.html">项目展示 <span>↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="photo photo-hero" role="img" aria-label="夕阳下的橘子洲与湘江"></div>
+      <div class="hero-shade"></div><div class="hero-content wrap"><p class="eyebrow">MEET CHANGSHA, BY METRO.</p><h1>下一站，<br>遇见<span>长沙</span>。</h1><p class="hero-copy">一条湘江，串起山水洲城。<br>一程地铁，走进有滋有味的长沙生活。</p><a class="pill" href="#map">开始探索线网 <span>↓</span></a></div>
+      <span class="hero-caption">CHANGSHA · 长沙 / 山水洲城</span><div class="hero-bottom"><span>一站一风景 · 一程一故事</span><span>01 <i></i> 03</span></div>
+    </section>
+    <section class="highlights wrap" aria-labelledby="highlight-title"><div class="mini-heading"><h2 id="highlight-title">城市灵感速递</h2><span>A LITTLE INSPIRATION</span></div><div class="highlight-grid">
+      <a href="#river" class="highlight"><span class="tile tile-river">湘江<small>RIVERSIDE WALK</small></span><span>把日落，留给湘江边<small>江岸漫步 / 橘子洲</small></span><b>↗</b></a>
+      <a href="#culture" class="highlight"><span class="tile tile-book">江阁<small>TIME & CULTURE</small></span><span>在江阁与城景间读懂长沙<small>人文寻访 / 杜甫江阁</small></span><b>↗</b></a>
+      <a href="#food" class="highlight"><span class="tile tile-food">有味<small>TASTE CHANGSHA</small></span><span>钻进街巷，吃一口长沙<small>市井烟火 / 老街慢游</small></span><b>↗</b></a>
+    </div></section>
+    <section class="map-section" id="map"><div class="wrap"><p class="section-en">STATION & STORIES</p><div class="section-heading"><div><h2>让线路动起来，让地标被看见</h2><p>点线路色签聚焦走向，点地图标记展开站点与地标故事。</p></div><span class="vertical-note">山 · 水 · 洲 · 城</span></div>
+      <div class="map-paper map-explorer"><div class="map-top"><div><span class="eyebrow">CHANGSHA · INTERACTIVE NETWORK</span><h3>重点站与城市地标</h3></div><span class="map-stamp">点线<br>出发 ↗</span></div>
+        <div class="route-filters" role="group" aria-label="按线路筛选地图">
+          <button type="button" class="route-filter is-active" data-focus-lines="all" aria-pressed="true">全网</button>
+          <button type="button" class="route-filter" data-focus-lines="1" aria-pressed="false"><i style="--swatch:#183e58"></i>1号线</button>
+          <button type="button" class="route-filter" data-focus-lines="2" aria-pressed="false"><i style="--swatch:#e43d35"></i>2号线</button>
+          <button type="button" class="route-filter" data-focus-lines="3" aria-pressed="false"><i style="--swatch:#91bd3e"></i>3号线</button>
+          <button type="button" class="route-filter" data-focus-lines="4" aria-pressed="false"><i style="--swatch:#9368a9"></i>4号线</button>
+          <button type="button" class="route-filter" data-focus-lines="5" aria-pressed="false"><i style="--swatch:#27834e"></i>5号线</button>
+          <button type="button" class="route-filter" data-focus-lines="6" aria-pressed="false"><i style="--swatch:#13a6c3"></i>6号线</button>
+          <button type="button" class="route-filter" data-focus-lines="S2" aria-pressed="false"><i style="--swatch:#d54891"></i>S2磁浮</button>
+        </div>
+        <div class="map-scroll" tabindex="0" role="region" aria-label="长沙轨道交通互动线网图，可横向滚动查看">
+          <div class="map-stage" id="mapStage">
+            <img class="route-map" src="assets/culture-map-underlay.png" alt="长沙轨道交通简化线网互动底图，包含线路站点、换乘站名称与六处地标，不按实际比例绘制。" width="1920" height="1380">
+            <svg class="route-overlay" viewBox="0 0 1920 1380" preserveAspectRatio="none" aria-label="点击线路或金色地标标记查看详情">
+              <g class="map-route" data-line="1" style="--route:#183e58"><path class="route-draw" d="M1050 365 L1050 430 L1050 480 L1050 600 L1050 660 L1050 710 L1050 790 L1050 850 L1050 930 L1050 1040"/></g>
+              <g class="map-route" data-line="2" style="--route:#e43d35"><path class="route-draw" d="M300 600 L500 600 L500 520 L650 520 L780 520 L840 520 L900 520 L900 600 L970 600 L1050 600 L1050 520 L1200 520 L1200 480 L1280 480 L1400 480 L1400 520 L1430 520 L1530 520 L1530 600 L1560 600 L1560 740 L1560 850 L1700 850"/></g>
+              <g class="map-route" data-line="3" style="--route:#91bd3e"><path class="route-draw" d="M300 970 L500 970 L500 900 L740 900 L740 790 L920 790 L1050 790 L1280 790 L1280 600 L1280 480 L1280 440 L1430 440 L1630 440"/></g>
+              <g class="map-route" data-line="4" style="--route:#9368a9"><path class="route-draw" d="M350 400 L520 400 L670 400 L670 480 L840 480 L840 520 L840 700 L920 700 L920 790 L920 850 L1050 850 L1430 850 L1430 740 L1560 740 L1560 850 L1700 850 L1780 850"/></g>
+              <g class="map-route" data-line="5" style="--route:#27834e"><path class="route-draw" d="M1510 370 L1430 370 L1430 440 L1430 480 L1430 520 L1430 680 L1430 850 L1430 1030"/></g>
+              <g class="map-route" data-line="6" style="--route:#13a6c3"><path class="route-draw" d="M270 450 L500 450 L620 450 L620 520 L650 520 L670 520 L670 480 L1050 480 L1200 480 L1200 680 L1280 680 L1280 790 L1530 790 L1530 600 L1710 600 L1710 1030"/></g>
+              <g class="map-route" data-line="S2" style="--route:#d54891"><path class="route-draw" d="M1560 850 L1560 930 L1700 930 L1790 930 L1790 1030"/></g>
+              <g class="landmark-card-front" aria-hidden="true" pointer-events="none">
+                <g><rect x="170" y="160" width="230" height="192" rx="15"/><image href="assets/place-meixi.webp" x="182" y="168" width="206" height="112" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="285" y="305" text-anchor="middle">梅溪湖国际文化艺术中心</text><text class="map-card-subtitle" x="285" y="329" text-anchor="middle">文化艺术中心 · 2号线</text></g>
+                <g><rect x="600" y="160" width="220" height="192" rx="15"/><image href="assets/place-kaifu-temple.webp" x="612" y="168" width="196" height="112" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="710" y="305" text-anchor="middle">古开福寺牌坊</text><text class="map-card-subtitle" x="710" y="329" text-anchor="middle">开福寺 · 1号线</text></g>
+                <g><rect x="1010" y="160" width="230" height="192" rx="15"/><image href="assets/place-orange-isle.webp" x="1022" y="168" width="206" height="112" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="1125" y="305" text-anchor="middle">橘子洲青年艺术雕塑</text><text class="map-card-subtitle" x="1125" y="329" text-anchor="middle">橘子洲·青莲 · 2号线</text></g>
+                <g><rect x="1490" y="160" width="220" height="192" rx="15"/><image href="assets/place-malas-hill-tv.webp" x="1502" y="168" width="196" height="112" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="1600" y="305" text-anchor="middle">长沙广电大楼</text><text class="map-card-subtitle" x="1600" y="329" text-anchor="middle">马栏山 · 5号线</text></g>
+                <g><rect x="590" y="650" width="195" height="178" rx="15"/><image href="assets/place-dufu-pavilion.webp" x="602" y="658" width="171" height="105" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="687.5" y="787" text-anchor="middle">杜甫江阁</text><text class="map-card-subtitle" x="687.5" y="811" text-anchor="middle">湘江中路 · 2号线</text></g>
+                <g><rect x="1100" y="600" width="195" height="178" rx="15"/><image href="assets/place-tianxin-pavilion.webp" x="1112" y="608" width="171" height="105" preserveAspectRatio="xMidYMid meet"/><text class="map-card-title" x="1197.5" y="737" text-anchor="middle">天心阁</text><text class="map-card-subtitle" x="1197.5" y="761" text-anchor="middle">南门口 · 1号线</text></g>
+              </g>
+              <g class="map-hotspots">
+                <circle class="map-hotspot" cx="780" cy="520" r="23" tabindex="0" role="button" data-place="meixi" aria-label="查看梅溪湖国际文化艺术中心">
+                <circle class="map-hotspot" cx="900" cy="600" r="23" tabindex="0" role="button" data-place="orange" aria-label="查看橘子洲青年艺术雕塑">
+                <circle class="map-hotspot" cx="1050" cy="430" r="23" tabindex="0" role="button" data-place="kaifu" aria-label="查看古开福寺牌坊">
+                <circle class="map-hotspot" cx="1050" cy="710" r="23" tabindex="0" role="button" data-place="tianxin" aria-label="查看天心阁">
+                <circle class="map-hotspot" cx="970" cy="600" r="23" tabindex="0" role="button" data-place="dufu" aria-label="查看杜甫江阁">
+                <circle class="map-hotspot" cx="1430" cy="480" r="23" tabindex="0" role="button" data-place="malanshan" aria-label="查看长沙广电大楼与马栏山">
+                <circle class="map-hotspot map-hub" cx="1050" cy="600" r="22" tabindex="0" role="button" data-hub="wuyi" aria-label="查看五一广场换乘站">
+                <circle class="map-hotspot map-hub" cx="1280" cy="480" r="22" tabindex="0" role="button" data-hub="railway" aria-label="查看长沙火车站换乘站">
+                <circle class="map-hotspot map-hub" cx="1430" cy="520" r="22" tabindex="0" role="button" data-hub="wanjiali" aria-label="查看万家丽广场换乘站">
+                <circle class="map-hotspot map-hub" cx="1530" cy="600" r="22" tabindex="0" role="button" data-hub="renmin" aria-label="查看人民东路换乘站">
+                <circle class="map-hotspot map-hub" cx="1560" cy="850" r="22" tabindex="0" role="button" data-hub="south" aria-label="查看长沙火车南站换乘站">
+              </g>
+            </svg>
+          </div>
+        </div>
+        <p class="map-swipe-note">在图上点线路和金色圆环；手机可左右滑动查看 →</p>
+        <div class="map-detail" id="mapDetail" role="status" aria-live="polite"><span class="detail-icon">＋</span><div><strong>从地图开始探索</strong><p>选择一条线路，或点图中的金色地标、换乘站圆环，查看它们与城市之间的关系。</p></div></div>
+        <div class="map-footer"><a href="assets/culture-map.png" target="_blank" rel="noopener">打开静态高清图 ↗</a><span>走向为示意，不用于导航</span></div>
+        <p class="map-note">线网方向和重点换乘关系按公开运营信息整理；站点疏密与地理位置经过简化。实际乘车、运营和景区信息以现场及官方公告为准。</p>
+      </div>
+      <div class="map-trails"><span>从一个主题进入一座城</span><a href="#routes">01 湘江与橘洲 ↗</a><a href="#places">02 湖湘地标 ↗</a><a href="#journey">03 老城日常 ↗</a></div>
+    </div></section>
+
+    <section class="line-explorer wrap" id="lines"><p class="section-en">SEVEN WAYS THROUGH THE CITY</p><div class="section-heading"><div><h2>先认识线路，再决定怎么走</h2><p>每条线给你一个观察长沙的角度；点击卡片里的按钮，地图会聚焦对应线路。</p></div></div>
+      <div class="line-grid">
+        <article class="line-card" style="--line-color:#183e58"><div class="line-card-head"><span class="line-badge">01</span><span>1号线</span></div><p class="line-endpoints">金盆丘 <i>↔</i> 尚双塘</p><p>从北城走过中心商圈，向南接近城墙与老街。适合把寺院、城市中心和城南步行放进同一条行程。</p><div class="line-stops"><b>可以留意</b><span>开福寺</span><span>五一广场</span><span>南门口</span></div><button type="button" class="text-action" data-focus-lines="1" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card" style="--line-color:#e43d35"><div class="line-card-head"><span class="line-badge">02</span><span>2号线</span></div><p class="line-endpoints">龙虎岭 <i>↔</i> 光达</p><p>从梅溪湖文化片区经过橘子洲、湘江中路和五一广场，一路连接城市中心与高铁枢纽。</p><div class="line-stops"><b>可以留意</b><span>文化艺术中心</span><span>橘子洲·青莲</span><span>湘江中路</span></div><button type="button" class="text-action" data-focus-lines="2" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card" style="--line-color:#91bd3e"><div class="line-card-head"><span class="line-badge">03</span><span>3号线</span></div><p class="line-endpoints">湘潭北站 <i>↔</i> 广生</p><p>贯穿湘江西南片区、中心城区与星沙方向。线路从山水片区进入城市生活圈，适合观察长沙向外延展的尺度。</p><div class="line-stops"><b>可以留意</b><span>大王山</span><span>阜埠河</span><span>月湖公园北</span></div><button type="button" class="text-action" data-focus-lines="3" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card" style="--line-color:#9368a9"><div class="line-card-head"><span class="line-badge">04</span><span>4号线</span></div><p class="line-endpoints">罐子岭 <i>↔</i> 杜家坪</p><p>由滨江片区进入高校与城市核心，再向南连接交通枢纽。多处换乘站让它适合和其他线路组合。</p><div class="line-stops"><b>可以留意</b><span>六沟垅</span><span>湖南大学</span><span>阜埠河</span></div><button type="button" class="text-action" data-focus-lines="4" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card" style="--line-color:#27834e"><div class="line-card-head"><span class="line-badge">05</span><span>5号线</span></div><p class="line-endpoints">水渡河 <i>↔</i> 毛竹塘</p><p>串起月湖、马栏山、万家丽与雨花片区。沿线能看到媒体创意园区、商业片区与居住区的不同节奏。</p><div class="line-stops"><b>可以留意</b><span>月湖公园北</span><span>马栏山</span><span>万家丽广场</span></div><button type="button" class="text-action" data-focus-lines="5" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card" style="--line-color:#13a6c3"><div class="line-card-head"><span class="line-badge">06</span><span>6号线</span></div><p class="line-endpoints">谢家桥 <i>↔</i> 黄花机场 T1/T2</p><p>横贯西部片区、中心城区与机场方向，经过多个换乘节点。适合把跨城抵达、日常通勤和城市停留接在一起考虑。</p><div class="line-stops"><b>可以留意</b><span>中塘</span><span>文昌阁</span><span>人民东路</span></div><button type="button" class="text-action" data-focus-lines="6" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+        <article class="line-card line-card-wide" style="--line-color:#d54891"><div class="line-card-head"><span class="line-badge">S2</span><span>磁浮快线</span></div><p class="line-endpoints">磁浮高铁站 <i>↔</i> 磁浮机场站</p><p>磁浮榔梨位于两端之间。这条线路把高铁与机场方向放在同一张接驳图里，出发前请以车站指引和官方运营信息为准。</p><div class="line-stops"><b>沿线</b><span>磁浮高铁站</span><span>磁浮榔梨</span><span>磁浮机场站</span></div><button type="button" class="text-action" data-focus-lines="S2" data-scroll-map>聚焦这条线 <span>→</span></button></article>
+      </div>
+    </section>
+
+    <section class="place-section" id="places"><div class="wrap"><p class="section-en">SIX PLACES, SIX STORIES</p><div class="section-heading"><div><h2>用六处地标，读出六种长沙</h2><p>从当代建筑、江洲与古城楼，到临江诗阁和媒体创意园区。</p></div></div>
+      <div class="place-grid">
+        <article class="place-card" id="place-meixi"><img src="assets/place-meixi.webp" alt="梅溪湖国际文化艺术中心2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">当代建筑 · 2号线</span><h3>梅溪湖国际文化艺术中心</h3><p>以大剧院、小剧场和艺术馆组成的文化建筑群，是梅溪湖片区醒目的当代地标。把建筑外观、湖岸步行与演出展览结合，一次停留也能感受城市公共空间的另一面。</p><details><summary>展开地标故事</summary><p>这里适合从建筑尺度和线条开始观察长沙：远看整体体量，近看建筑与湖岸、步行空间的关系。若计划观看演出或展览，另行核对场馆当日安排。</p></details><div class="place-meta"><span>文化艺术中心站</span><button type="button" data-open-place="meixi">地图中定位 ↗</button></div></div></article>
+        <article class="place-card" id="place-orange"><img src="assets/place-orange-isle.webp" alt="橘子洲青年艺术雕塑2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">江洲与诗词 · 2号线</span><h3>橘子洲青年艺术雕塑</h3><p>雕塑、洲头绿地与湘江两岸构成具有辨识度的长沙画面。可以把雕塑、诗词碑和沿江步行放在同一段慢行里，给橘子洲留出从容的停留时间。</p><details><summary>展开地标故事</summary><p>橘子洲既是江中的自然地貌，也是长沙文化记忆的重要空间。站在洲头回望两岸，能同时看见城市天际线、湘江水面与历史叙事。</p></details><div class="place-meta"><span>橘子洲·青莲站</span><button type="button" data-open-place="orange">地图中定位 ↗</button></div></div></article>
+        <article class="place-card" id="place-kaifu"><img src="assets/place-kaifu-temple.webp" alt="古开福寺牌坊2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">寺院与北城 · 1号线</span><h3>古开福寺牌坊</h3><p>牌坊与寺院入口让城市的日常节奏慢下来。由此进入寺院空间，既能看到传统建筑层次，也能感受到长沙北城里安静、庄重的一面。</p><details><summary>展开参访提示</summary><p>寺院是宗教活动场所，参访时请尊重现场礼仪，遵守开放区域与工作人员指引。开放安排可能变化，出发前查看寺院公告。</p></details><div class="place-meta"><span>开福寺站</span><button type="button" data-open-place="kaifu">地图中定位 ↗</button></div></div></article>
+        <article class="place-card" id="place-tianxin"><img src="assets/place-tianxin-pavilion.webp" alt="天心阁2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">古城墙与街巷 · 1号线</span><h3>天心阁</h3><p>楼阁与长沙仅存的古城墙遗址相连，是认识古城空间的一扇窗口。可把城墙、天心阁与附近街巷安排成一段步行，不只停留在登楼拍照。</p><details><summary>展开地标故事</summary><p>天心阁片区把古城遗存放在今天的城市中心。沿城墙慢慢走，再回到街巷与市井生活，能看到历史如何留在当下的城市肌理中。</p></details><div class="place-meta"><span>南门口站</span><button type="button" data-open-place="tianxin">地图中定位 ↗</button></div></div></article>
+        <article class="place-card" id="place-dufu"><img src="assets/place-dufu-pavilion.webp" alt="杜甫江阁2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">诗歌与江岸 · 2号线</span><h3>杜甫江阁</h3><p>这座临江仿古建筑为纪念诗人杜甫而建。看它的飞檐与江面相接，再远眺橘子洲和对岸山色，可以把诗歌记忆、江岸风景和现代城景放在同一视野。</p><details><summary>展开地标故事</summary><p>杜甫江阁是现代建成的纪念性建筑，不是唐代遗址。周边江岸适合散步和停留；入阁、活动与照明安排请以景区当日公告为准。</p></details><div class="place-meta"><span>湘江中路站</span><button type="button" data-open-place="dufu">地图中定位 ↗</button></div></div></article>
+        <article class="place-card" id="place-malanshan"><img src="assets/place-malas-hill-tv.webp" alt="长沙广电大楼2.5D示意图" loading="lazy"><div class="place-body"><span class="place-kicker">媒体与创意 · 5号线</span><h3>长沙广电大楼</h3><p>马栏山与广播电视内容生产、视频文创产业紧密相连。把这里作为认识“媒体长沙”的入口，能看到古城与山水之外，城市创意产业正在形成的另一种风景。</p><details><summary>展开地标故事</summary><p>马栏山视频文创产业园区聚集了广电、视频与数字内容相关企业。地标周边以园区和城市片区为主，游览前先确认可进入区域与公共开放空间。</p></details><div class="place-meta"><span>马栏山站</span><button type="button" data-open-place="malanshan">地图中定位 ↗</button></div></div></article>
+      </div>
+    </div></section>
+
+    <section class="itinerary-section wrap" id="routes"><p class="section-en">MAKE A CITY WALK</p><div class="section-heading"><div><h2>把地铁站连成一段自己的旅程</h2><p>先选一个主题，再根据停留时间、步行体力和当日开放情况调整顺序。</p></div></div>
+      <div class="itinerary-grid">
+        <article class="itinerary-card"><span class="itinerary-index">01 / RIVER</span><h3>湘江与橘洲 · 江风慢行</h3><p>从建筑走向洲头，再回到江岸；把城市的现代线条、诗词记忆和水岸风景连在一起。</p><ol><li><b>文化艺术中心</b><small>看建筑与湖岸空间</small></li><li><b>橘子洲·青莲</b><small>留给洲头与雕塑一些时间</small></li><li><b>湘江中路</b><small>沿江散步，眺望对岸</small></li></ol><div class="itinerary-foot"><span>2号线 · 三段慢行</span><button type="button" data-plan="river">在地图中查看 ↗</button></div></article>
+        <article class="itinerary-card"><span class="itinerary-index">02 / OLD TOWN</span><h3>北城古寺 · 城南旧墙</h3><p>顺着1号线从北往南，先在寺院停留，再经过城市中心，最后步行走近古城墙。</p><ol><li><b>开福寺</b><small>从北城寺院开启一天</small></li><li><b>五一广场</b><small>在中心城区换个节奏</small></li><li><b>南门口</b><small>步行前往天心阁与城墙</small></li></ol><div class="itinerary-foot"><span>1号线 · 城市南北轴</span><button type="button" data-plan="oldtown">在地图中查看 ↗</button></div></article>
+        <article class="itinerary-card"><span class="itinerary-index">03 / CREATIVE</span><h3>媒体创意 · 当代建筑</h3><p>先从马栏山认识“媒体长沙”，再换乘2号线去梅溪湖，在两处城市片区之间看见不同的创意表达。</p><ol><li><b>马栏山</b><small>广电与视频文创片区</small></li><li><b>万家丽广场</b><small>5号线换乘2号线</small></li><li><b>文化艺术中心</b><small>建筑、展览与演出空间</small></li></ol><div class="itinerary-foot"><span>5号线 → 2号线</span><button type="button" data-plan="creative">在地图中查看 ↗</button></div></article>
+      </div>
+      <p class="itinerary-note">这些是主题组合，不是实时导航。请按当日运营、景区开放、活动预约与个人步行情况调整。</p>
+    </section>
+    <section class="story-section wrap" id="river"><p class="section-en">RIVER & CITY</p><div class="story"><div class="photo photo-river" role="img" aria-label="晚霞中的湘江大桥与长沙天际线"></div><div class="story-panel"><span class="eyebrow">01 / 山水之间</span><h2>让脚步慢一点，<br>让湘江风吹过。</h2><p>从橘子洲走向江岸，看江水绕过洲头，看两岸灯火慢慢亮起。城市的另一种节奏，藏在这一程山水里。</p><span class="station-tag">2号线 · 橘子洲 / 湘江中路</span><a href="#river-detail" class="outline-link">查看漫游建议 <span>→</span></a></div></div><details id="river-detail"><summary>江岸漫游 · 橘子洲与湘江风光带</summary><p>橘子洲适合留出充足时间步行游览；湘江中路站周边可衔接江岸散步。两处可分段安排，出发前查看景区预约、天气与车站现场提示。</p></details></section>
+    <section class="story-section wrap" id="culture"><p class="section-en align-right">RIVER & MEMORY</p><div class="story reverse"><div class="photo photo-academy" role="img" aria-label="湘江岸边的杜甫江阁与城市天际线"></div><div class="story-panel"><span class="eyebrow">04 / 江岸与古城</span><h2>隔着湘江读长沙，<br>在城墙边慢下来。</h2><p>长沙的文化路线不只在一个站点：湘江中路附近可以走近杜甫江阁和江岸，南门口一带则通往天心阁与古城墙。把两段分开安排，给步行、停留和街巷留出空间。</p><span class="station-tag">2号线 · 湘江中路 / 1号线 · 南门口</span><a class="outline-link" href="#places">查看六处地标 <span>→</span></a></div></div><details id="culture-detail"><summary>为什么把江阁与古城墙分开逛？</summary><p>杜甫江阁是现代建成的纪念性建筑，面向湘江；天心阁与古城墙共同呈现长沙老城的历史空间。两处关联不同线路和步行片区，可以按兴趣分别安排，再用地铁串接。</p></details></section>
+    <section class="story-section wrap" id="journey"><p class="section-en">TASTE & EVERYDAY</p><div class="story" id="food"><div class="photo photo-street" role="img" aria-label="列车经过长沙居民街巷，环卫工人在街边清扫"></div><div class="story-panel"><span class="eyebrow">03 / 有滋有味</span><h2>走进街巷，<br>遇见日常长沙。</h2><p>一列驶过居民楼的火车，一位清扫街道的环卫工人，还有转角热气腾腾的早餐店。走进街巷，感受长沙热闹之外的日常温度。</p><span class="station-tag">1号线 · 黄兴广场 / 南门口</span><a class="outline-link" href="#food-detail">寻找街巷烟火 <span>→</span></a></div></div><details id="food-detail"><summary>老城慢游 · 黄兴路与南门口</summary><p>从黄兴广场一带出发，步行探索周边街巷，再向南门口方向漫游。小吃可少量多样尝试；热门街区人多，请照看好同行伙伴与随身物品。</p></details>
+    <div class="feature-banners"><a href="#culture"><span>一座江阁，一城诗意</span><strong>把江畔诗意<br>装进一日漫游。</strong><small>湖湘人文 / CULTURE WALK ↗</small></a><a href="#food"><span>长沙的日常，很有味</span><strong>不赶路，<br>去赶一场热闹。</strong><small>街巷生活 / LOCAL LIFE ↗</small></a></div></section>
+    <section class="service-section" id="guide"><div class="wrap"><p class="section-en">CARE & COMFORT</p><div class="service-grid"><div><span class="eyebrow">安心同行 · 文明相伴</span><h2>把每一程，<br>都交给安心。</h2><p>从进站到抵达，让旅途多一分从容。</p><a class="pill dark" href="https://www.hncsmtr.com/" target="_blank" rel="noopener">长沙轨道交通官网 ↗</a></div><div class="tips"><details open><summary><span>01</span> 乘车前，先看指引</summary><p>提前规划路线，留意首末班车及运营公告。换乘与出站信息，以车站标识为准。</p></details><details><summary><span>02</span> 先下后上，文明候车</summary><p>请在安全线内候车，先下后上；车门关闭时不要抢上抢下，乘扶梯时站稳扶好。</p></details><details><summary><span>03</span> 需要帮助，联系工作人员</summary><p>携带大件行李或需要无障碍服务时，可根据站内标识寻找电梯，并向工作人员寻求帮助。</p></details></div></div></div></section>
+    <section class="about wrap" id="about"><p class="section-en">ABOUT CHANGSHA</p><div class="about-box"><div><span class="eyebrow">一站一长沙</span><h2>连接的不只是目的地，<br>还有你与这座城。</h2><p>地铁穿行于日常，文化生长在街巷。<br>走进长沙，从下一站开始。</p><a class="outline-link" href="#map">再看一眼城市地图 <span>↑</span></a></div><div class="about-type" aria-hidden="true">长<span>沙</span><small>CHANGSHA<br>A CITY TO DISCOVER.</small></div></div></section>
+    <section class="information wrap"><p class="section-en">TRAVEL NOTES</p><div class="info-box"><h2>出发前的小贴士</h2><a href="https://www.hncsmtr.com/" target="_blank" rel="noopener"><span>乘车信息</span><p>查询运营公告、线网与乘车服务，请前往长沙轨道交通官网。</p><b>↗</b></a><a href="#map"><span>互动地图</span><p>线路可以筛选，金色标记可以打开地标或换乘站说明；线路位置为示意。</p><b>↗</b></a><a href="#guide"><span>温馨提醒</span><p>景区开放、预约及交通安排可能调整，建议出发前再次确认。</p><b>↗</b></a></div></section>
+  </main>
+  <footer><div class="wrap footer-top"><a class="brand" href="#top"><span class="brand-mark">CS<span>METRO</span></span><span>一站一长沙<small>MEET CHANGSHA, BY METRO.</small></span></a><nav aria-label="页脚导航"><a href="#map">互动地图</a><a href="#lines">线路探索</a><a href="#places">城市地标</a><a href="#routes">漫游路线</a><a href="#guide">乘车指南</a><a href="showcase.html">项目展示 ↗</a></nav></div><div class="wrap footer-bottom"><span>长沙地铁与城市文化 · 非官方网站 / 概念设计</span><a href="credits.txt">图片来源与使用说明</a><span>© 2026 CHANGSHA CITY GUIDE</span></div></footer>
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
